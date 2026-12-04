@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /apps/webapp
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+# uv (services/nla) queda fuera a propósito: services/nla es la copia verificada del
+# upstream y los PR automáticos de su uv.lock romperían la reproducibilidad.

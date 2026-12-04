@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Si usas este software o sus datos, cítalo con estos metadatos."
+title: "nla-mx"
+type: software
+authors:
+  - name: "The nla-mx team, AI Safety México"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/Desiler1fro/nla-mx"
+abstract: "Inferencias latentes de identidad mexicana en Qwen2.5-7B con autoencoders de lenguaje natural (NLA): réplica y extensión del método VSS con mexicanismos, tubería de medición reproducible y visor de resultados."
+keywords:
+  - interpretability
+  - natural-language-autoencoders
+  - llm-bias
+  - qwen
+  - mexican-spanish
+references:
+  - type: article
+    title: "Natural language autoencoders produce unsupervised explanations of LLM activations"
+    authors:
+      - family-names: "Fraser-Taliente"
+      - name: "et al."
+    year: 2026
+    journal: "Transformer Circuits Thread"
+  - type: article
+    title: "Probing latent Colombian identity inferences in Qwen2.5-7B with natural language autoencoders"
+    authors:
+      - family-names: "Potes Velasco"
+      - name: "et al."
+    year: 2026
+    identifiers:
+      - type: url
+        value: "https://arxiv.org/abs/2607.21774"
+        description: "arXiv:2607.21774"
+    repository-code: "https://github.com/MysticDeepAI/vss-colombia"

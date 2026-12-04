@@ -1,0 +1,51 @@
+# Variables de entorno con secretos (se versiona solo la plantilla)
+.env
+.env.*
+!.env.example
+
+# Python (services/nla)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Node / Next.js (apps/webapp)
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Pesos de modelos, nunca al repo
+*.safetensors
+*.bin
+*.pt
+*.gguf
+*.ckpt
+
+# Resultados crudos de los pilotos
+experimentos/
+piloto_m*_resultados*.json
+
+# graphify (herramienta local, no se distribuye)
+graphify-out/
+.graphifyignore
+.claude/skills/graphify/
+
+# Configuración local de Claude Code
+.claude/settings.json
+.claude/settings.local.json
+.claude/CLAUDE.md
+/CLAUDE.md
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*:Zone.Identifier

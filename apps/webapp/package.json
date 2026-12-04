@@ -1,0 +1,43 @@
+{
+  "name": "nla-mx-visor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint --quiet . && tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@tailwindcss/container-queries": "^0.1.1",
+    "next": "15.5.29",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.3",
+    "@tailwindcss/typography": "^0.5.9",
+    "@types/node": "^22.13.1",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "autoprefixer": "^10.4.14",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.15",
+    "eslint-config-prettier": "^10.0.1",
+    "postcss": "^8.5.26",
+    "prettier": "^3.5.3",
+    "prettier-plugin-organize-imports": "^4.1.0",
+    "prettier-plugin-tailwindcss": "^0.6.11",
+    "tailwindcss": "^3.3.2",
+    "tailwindcss-animated": "^1.0.1",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8",
+    "vitest": "^4.1.10"
+  },
+  "overrides": {
+    "js-yaml": "^4.3.1",
+    "postcss": "$postcss",
+    "postcss-selector-parser": "^6.1.6"
+  }
+}

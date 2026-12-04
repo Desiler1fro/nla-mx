@@ -1,0 +1,7 @@
+# Hooks de pre-commit. Cada colaborador los activa una vez con `pre-commit install`.
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      # Escanea solo lo que está en stage; --redact oculta el secreto en la salida.
+      - id: gitleaks

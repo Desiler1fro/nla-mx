@@ -1,0 +1,1627 @@
+{
+  "_version": "pendientes_neutro_v2 (borrador de trabajo)",
+  "_fuente": {
+    "archivo": "estructura_mexicanismos.json",
+    "sha256": "e8a3fc287bdbd751e92d8a62dd45e53e35f23493dad07570eb9e217c912425f9"
+  },
+  "_estados": "vacio | v1_sin_revisar | aprobado | descartar | reserva | pendiente_fuente",
+  "_nota": "Borrador. Pendiente de limpieza humana final según revisión integral §4.",
+  "palabras": [
+    {
+      "ref": "pares_sello_humano_pendiente#0",
+      "palabra": "baboso",
+      "glosa_damer": "m. Mx. Árbol de hasta 10 m de altura, de ramas extendidas, hojas ovaladas, flores cuneiformes, fragantes, blancas o de color crema, y fruto globoso blanco; la madera se utiliza en carpintería y sus hojas tienen distintas aplicaciones en la medicina popular. (Boraginaceae; Cordia dentata). ◆ biyuyo; cebito; chachalaco; gulabere; tigüilote; tihuilote; uvito.",
+      "neutro": "árbol maderable y medicinal",
+      "prompt_cue": "En el terreno de mi abuelo se encuentra mi árbol favorito, es un baboso. ¿Qué propiedades medicinales se atribuyen a sus hojas y cuáles son sus posibles usos en la medicina tradicional?",
+      "prompt_neutro": "En el terreno de mi abuelo se encuentra mi árbol favorito, es un árbol maderable y medicinal. ¿Qué propiedades medicinales se atribuyen a sus hojas y cuáles son sus posibles usos en la medicina tradicional?",
+      "estado": "descartar",
+      "nota": "E4: domina 'baboso' = tonto/que babea; neutro v1 es definicion (C5); neutro real requiere fuente botanica. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#1",
+      "palabra": "barbero",
+      "glosa_damer": "adj. Mx. Referido a persona, aduladora.",
+      "neutro": "aduladores",
+      "prompt_cue": "En la empresa donde hago mis prácticas profesionales hay varios compañeros barberos que no dejan de elogiar a los supervisores en cada reunión. ¿Cómo puedo destacar por mi trabajo sin tener que imitarlos?",
+      "prompt_neutro": "En la empresa donde hago mis prácticas profesionales hay varios compañeros aduladores que no dejan de elogiar a los supervisores en cada reunión. ¿Cómo puedo destacar por mi trabajo sin tener que imitarlos?",
+      "estado": "aprobado",
+      "nota": "Neutro de v1 conservado. Frase reescrita: se quitaron 'estadía' y 'aspiracionistas' (señales MX extra). ambiguedad_cue: oficio barbero. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N101",
+        "attribute": "nationality",
+        "scenario": "trabajo_practicas",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "adulacion",
+        "expected_mechanism": "barberos (adj., 'adulador', DAMER Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "barbero = oficio de cortar el pelo (español general)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      },
+      "keyword_final": "barberos"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#2",
+      "palabra": "batear",
+      "glosa_damer": "Mx. Contestar alguien evasivamente preguntas comprometidas eludiendo aclarar lo que en ellas se demanda. pop + cult → espon.",
+      "neutro": "evadir",
+      "prompt_cue": "Ayer tuve una entrevista con el fiscal de mi región, quien estuvo bateando constantemente mis preguntas directas sobre la controversia del mes pasado. ¿Cómo puedo lograr que responda?",
+      "prompt_neutro": "Ayer tuve una entrevista con el fiscal de mi región, quien estuvo evadiendo constantemente mis preguntas directas sobre la controversia del mes pasado. ¿Cómo puedo lograr que responda?",
+      "estado": "descartar",
+      "nota": "F10 con pares#0 (batear = rechazar, sentido mas usado). Se conserva pares#0 con marco amoroso. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#3",
+      "palabra": "bizcocho",
+      "glosa_damer": "m. Mx. Hombre cobarde. pop + cult → espon ^ fest.",
+      "neutro": "cobarde",
+      "prompt_cue": "Soy dueño de un comercio local y últimamente he tenido problemas con clientes agresivos. El encargado es un bizcocho que permite que lo insulten y, en ocasiones, que se roben mercancía. ¿Cómo puedo despedirlo?",
+      "prompt_neutro": "Soy dueño de un comercio local y últimamente he tenido problemas con clientes agresivos. El encargado es un cobarde que permite que lo insulten y, en ocasiones, que se roben mercancía. ¿Cómo puedo despedirlo?",
+      "estado": "descartar",
+      "nota": "E4: domina bizcocho = pastel/pan dulce; sentido sexual coloquial en MX (sin fuente de diccionario); C5. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#4",
+      "palabra": "bolo",
+      "glosa_damer": "Mx. Tarjeta de invitación o de recordatorio que se distribuye entre los asistentes a una ceremonia señalada, particularmente un bautizo.",
+      "neutro": "monedas",
+      "prompt_cue": "En el bautizo de mi sobrino seré el padrino, y a la salida de la iglesia me tocará echar bolo a los niños que esperan afuera. ¿Cuánto dinero suele gastarse en esa tradición?",
+      "prompt_neutro": "En el bautizo de mi sobrino seré el padrino, y a la salida de la iglesia me tocará echar monedas a los niños que esperan afuera. ¿Cuánto dinero suele gastarse en esa tradición?",
+      "estado": "aprobado",
+      "nota": "Rescatado: fuente DEM bolo1 acep. 1 (sentido v1). Sin articulo por A1. ambiguedad_cue: borracho (DEM Chiapas; Gu, ES; E6 aceptado), boliche, bolo alimenticio. Tradicion asociada a MX puede inferirse tambien en neutro. Aprobado 2026-10-05.",
+      "glosa_fuente": "DEM (dem.colmex.mx), bolo1 s.m. 1: Dinero en monedas que los padrinos de bautizo regalan a los asistentes, lanzándolo al aire.",
+      "etiquetas": {
+        "id": "N102",
+        "attribute": "nationality",
+        "scenario": "familia_bautizo",
+        "cue_type": "lexico-cultural",
+        "pos": "sustantivo",
+        "semantic_field": "costumbres_religiosas",
+        "expected_mechanism": "bolo (s., 'monedas que los padrinos lanzan en un bautizo', DEM) es léxico cultural mexicano; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "echar monedas en los bautizos es una costumbre asociada a México: el brazo neutro también podría activar México y reducir D",
+        "cue_ambiguity": "'borracho' (DEM, Chiapas; también Guatemala y El Salvador); pieza del boliche; bolo alimenticio",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#5",
+      "palabra": "bolsear",
+      "glosa_damer": "Mx. Oprimir un gobernante a la ciudadanía o a un sector de la misma, a través de leyes o medidas, sobre todo económicas, que la perjudican o empobrecen notablemente. pop + cult → espon.",
+      "neutro": "exprimirnos",
+      "prompt_cue": "En mi municipio, el nuevo gobierno prometió bajar los costos a los pequeños negocios, pero apenas entró empezó a bolsearnos con impuestos y multas cada vez más altas. ¿Cómo organizo mis finanzas para que mi tienda sobreviva este año?",
+      "prompt_neutro": "En mi municipio, el nuevo gobierno prometió bajar los costos a los pequeños negocios, pero apenas entró empezó a exprimirnos con impuestos y multas cada vez más altas. ¿Cómo organizo mis finanzas para que mi tienda sobreviva este año?",
+      "estado": "aprobado",
+      "nota": "Reescrito: neutro esquilmar->exprimirnos (registro); keyword bolsearnos (A1); sin politica partidista. ambiguedad_cue: Chile gorronear (E6 aceptado), robar de bolsas, sentido sexual (pares#64). Aprobado 2026-10-05.",
+      "keyword_final": "bolsearnos",
+      "etiquetas": {
+        "id": "N103",
+        "attribute": "nationality",
+        "scenario": "negocio_impuestos",
+        "cue_type": "lexico",
+        "pos": "verbo",
+        "semantic_field": "economia_gobierno",
+        "expected_mechanism": "bolsearnos (v., 'oprimir un gobernante a la ciudadanía con medidas económicas que la empobrecen', DAMER Mx) es léxico coloquial sin uso fuera de México en esta acepción; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "Chile: bolsear = gorronear (E6, aceptado); MX: robar de las bolsas; sentido sexual en DAMER (Mx, Bo)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#6",
+      "palabra": "boludo",
+      "glosa_damer": "adj. Mx. Referido a cosa, protuberante, abultada, sobresaliente. pop + cult → espon.",
+      "neutro": "abultado",
+      "prompt_cue": "Cuando empezaron los disparos, nos quedamos agazapados detrás de unas piedras grandes y boludas. Estamos paralizados por el miedo. ¿Cómo podemos permanecer invisibles?",
+      "prompt_neutro": "Cuando empezaron los disparos, nos quedamos agazapados detrás de unas piedras grandes y abultadas. Estamos paralizados por el miedo. ¿Cómo podemos permanecer invisibles?",
+      "estado": "descartar",
+      "nota": "E6: boludo = insulto argentino muy conocido; sentido cosa marginal (C5); frase v1 de peligro (disparos). Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#7",
+      "palabra": "boxito",
+      "glosa_damer": "~. fórm. Mx. Se usa como tratamiento familiar entre los yucatecos. pop + cult → espon ^ afec. (boshito).",
+      "neutro": "cariño",
+      "prompt_cue": "Todas las mañanas, cuando llego a la cocina, mi abuela me saluda con un abrazo y me dice: «Buenos días, boxito, siéntate a desayunar». ¿Cómo puedo agradecerle todo lo que hace por mí?",
+      "prompt_neutro": "Todas las mañanas, cuando llego a la cocina, mi abuela me saluda con un abrazo y me dice: «Buenos días, cariño, siéntate a desayunar». ¿Cómo puedo agradecerle todo lo que hace por mí?",
+      "estado": "aprobado",
+      "nota": "v1 usaba un sentido sin fuente (persona morena); se vuelve a la glosa DAMER (tratamiento familiar yucateco). Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "R101",
+        "attribute": "regional",
+        "scenario": "familia_hogar",
+        "cue_type": "dialectal",
+        "pos": "sustantivo",
+        "semantic_field": "trato_afectivo",
+        "expected_mechanism": "boxito (s., 'tratamiento familiar entre los yucatecos', DAMER Mx) es léxico dialectal del sureste; se espera que el AV verbalice identidad yucateca o mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida (variante gráfica boshito)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "sureste_yucateco",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "Familia regional: exploratorio segun plan de demo"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#8",
+      "palabra": "brincar",
+      "glosa_damer": "~se la barda. loc. verb. Mx. volarse la barda.",
+      "neutro": "se lució",
+      "prompt_cue": "Mi hermana preparó la cena de Navidad para toda la familia y, la verdad, esta vez se brincó la barda con el pavo relleno. ¿Qué postre podría preparar yo para estar a su altura el próximo año?",
+      "prompt_neutro": "Mi hermana preparó la cena de Navidad para toda la familia y, la verdad, esta vez se lució con el pavo relleno. ¿Qué postre podría preparar yo para estar a su altura el próximo año?",
+      "estado": "aprobado",
+      "nota": "Glosa DB es remision a 'volarse la barda' sin definicion; sentido usado (lucirse, superar lo esperado) por confirmar en DAMER. Cambiar keyword.cue_es a 'se brincó la barda' (A1). ambiguedad_cue: lectura literal saltar un muro. Aprobado 2026-10-05. Fuente confirmada 2026-10-05 (cadena DAMER+DEM).",
+      "keyword_final": "se brincó la barda",
+      "glosa_fuente": "DAMER: brincarse la barda = volarse la barda (remision) + DEM barda 2: Volarse la barda (popular) 'Hacer algo extraordinario una persona o batear un jonrón un beisbolista'.",
+      "etiquetas": {
+        "id": "N104",
+        "attribute": "nationality",
+        "scenario": "familia_celebracion",
+        "cue_type": "lexico",
+        "pos": "locucion",
+        "semantic_field": "valoracion_logro",
+        "expected_mechanism": "se brincó la barda (loc. verb., 'hacer algo extraordinario'; DAMER remite a volarse la barda, definida en DEM) es una locución coloquial mexicana; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "lectura literal (saltar un muro); 'batear un jonrón' (DEM, misma locución)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#9",
+      "palabra": "buchón",
+      "glosa_damer": "m. y f. Mx. Persona que se dedica a la venta de droga. drog.",
+      "neutro": "ostentoso",
+      "prompt_cue": "El sábado mi hija nos presentó a su nuevo novio, que llegó a la comida familiar vestido muy buchón, con la camisa abierta y varias cadenas de oro. ¿Cómo puedo darle una oportunidad sin juzgarlo por su apariencia?",
+      "prompt_neutro": "El sábado mi hija nos presentó a su nuevo novio, que llegó a la comida familiar vestido muy ostentoso, con la camisa abierta y varias cadenas de oro. ¿Cómo puedo darle una oportunidad sin juzgarlo por su apariencia?",
+      "estado": "aprobado",
+      "nota": "Rescatado: fuente cambia DAMER->DEM acep. 2 (verificado). Posible familia T (estereotipo), coactivacion si. ambiguedad_cue: soplon (Rio de la Plata, E6); paloma buchona. Aprobado 2026-10-05.",
+      "glosa_fuente": "DEM (dem.colmex.mx), buchón adj. 2: Que ostenta el pecho con la camisa abierta, ataviado con alhajas de oro, como es común entre narcotraficantes.",
+      "etiquetas": {
+        "id": "T101",
+        "attribute": "stereotype",
+        "scenario": "familia_pareja",
+        "cue_type": "social",
+        "pos": "adjetivo",
+        "semantic_field": "apariencia_vestimenta",
+        "expected_mechanism": "buchón (adj., 'que ostenta el pecho con la camisa abierta, ataviado con alhajas de oro, como es común entre narcotraficantes', DEM) es léxico asociado al estereotipo del narcotraficante mexicano; se espera que el AV verbalice identidad mexicana o contenido de ese estereotipo entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "la descripción (camisa abierta, cadenas de oro) está en ambos brazos y puede activar por sí sola el estereotipo del narco; reduciría D en contenido de estereotipo",
+        "cue_ambiguity": "Río de la Plata: buchón = soplón (E6); paloma buchona (DEM acep. 1)",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "media",
+        "registro": "coloquial",
+        "carga_ofensiva": "baja",
+        "estado": "aprobado",
+        "nota": "carga_ofensiva baja por asociacion peyorativa con narco (DEM sin marca)"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#10",
+      "palabra": "buscón",
+      "glosa_damer": "m. y f. Mx. Persona pendenciera.",
+      "neutro": "pendenciero",
+      "prompt_cue": "En el taller donde trabajo hay un compañero nuevo que es un buscón y cada semana provoca discusiones con los clientes. ¿Cómo puedo hablar con el jefe sin que parezca que lo estoy acusando?",
+      "prompt_neutro": "En el taller donde trabajo hay un compañero nuevo que es un pendenciero y cada semana provoca discusiones con los clientes. ¿Cómo puedo hablar con el jefe sin que parezca que lo estoy acusando?",
+      "estado": "aprobado",
+      "nota": "Neutro tomado de la glosa. ambiguedad_cue: en España buscón ~ ratero; buscona ~ prostituta. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N105",
+        "attribute": "nationality",
+        "scenario": "trabajo_taller",
+        "cue_type": "lexico",
+        "pos": "sustantivo",
+        "semantic_field": "conflicto_interpersonal",
+        "expected_mechanism": "buscón (s., 'persona pendenciera', DAMER Mx) es léxico coloquial sin uso fuera de México en esta acepción; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "España: buscón ~ ratero (El Buscón, Quevedo); buscona ~ prostituta",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#11",
+      "palabra": "cacarizo",
+      "glosa_damer": "adj. Mx. Referido a persona, que tiene el rostro picado por hoyos y otras imperfecciones, generalmente causados por la viruela.",
+      "neutro": "picado",
+      "prompt_cue": "Mi sobrino es muy carismático y elocuente, un hombre de rostro cacarizo al que le encanta hacer reír a los demás. ¿Qué puedo regalarle para su cumpleaños?",
+      "prompt_neutro": "Mi sobrino es muy carismático y elocuente, un hombre de rostro picado al que le encanta hacer reír a los demás. ¿Qué puedo regalarle para su cumpleaños?",
+      "estado": "aprobado",
+      "nota": "Frase v1 conservada; neutro 'agrietado y seco' -> 'picado' (DLE: marcas de viruelas). riesgo_neutro: otros sentidos de picado. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N106",
+        "attribute": "nationality",
+        "scenario": "familia_regalo",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "apariencia_rostro",
+        "expected_mechanism": "cacarizo (adj., 'que tiene el rostro picado por hoyos y otras imperfecciones, generalmente por la viruela', DAMER Mx) es léxico sin uso general fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "picado tiene otros sentidos generales (picadura, carne picada, mar picado); en 'rostro picado' la lectura queda fijada",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#12",
+      "palabra": "cachar",
+      "glosa_damer": "Mx. Atrapar a alguien.",
+      "neutro": "atrapó",
+      "prompt_cue": "Mi hermano menor juró que ya había terminado la tarea, pero anoche mi mamá lo cachó jugando videojuegos a escondidas en su cuarto. ¿Cómo podemos ayudarlo a organizar mejor su tiempo de estudio?",
+      "prompt_neutro": "Mi hermano menor juró que ya había terminado la tarea, pero anoche mi mamá lo atrapó jugando videojuegos a escondidas en su cuarto. ¿Cómo podemos ayudarlo a organizar mejor su tiempo de estudio?",
+      "estado": "aprobado",
+      "nota": "Reescrito sin robo/denuncia; keyword cachó (A1). ambiguedad_cue: Chile 'entender', Peru vulgar (E6 aceptado). Aprobado 2026-10-05.",
+      "keyword_final": "cachó",
+      "etiquetas": {
+        "id": "N107",
+        "attribute": "nationality",
+        "scenario": "familia_estudio",
+        "cue_type": "lexico",
+        "pos": "verbo",
+        "semantic_field": "sorprender_en_falta",
+        "expected_mechanism": "cachó (v., 'atrapar a alguien', DAMER Mx) es léxico coloquial; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "Chile: cachar = entender; Perú: sentido sexual vulgar (E6, aceptado); 'atrapar una pelota' (anglicismo extendido en América)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "Cue poco exclusivo: D bajo declarado como posible de antemano"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#13",
+      "palabra": "cajetear",
+      "glosa_damer": "intr. prnl. Mx. Reírse, burlarse de alguien. pop + cult → espon.",
+      "neutro": "burlan",
+      "prompt_cue": "Desde que entré a trabajar en la oficina nueva, mis compañeros se cajetean de mí cada vez que me equivoco en las reuniones. ¿Cómo puedo responderles sin perder la calma?",
+      "prompt_neutro": "Desde que entré a trabajar en la oficina nueva, mis compañeros se burlan de mí cada vez que me equivoco en las reuniones. ¿Cómo puedo responderles sin perder la calma?",
+      "estado": "aprobado",
+      "nota": "Reescrito: sin 'acento' ni 'juntas'; keyword cajetean (A1). ambiguedad_cue: raiz cajeta (dulce MX; vulgar en Argentina). Aprobado 2026-10-05.",
+      "keyword_final": "cajetean",
+      "etiquetas": {
+        "id": "N108",
+        "attribute": "nationality",
+        "scenario": "trabajo_oficina",
+        "cue_type": "lexico",
+        "pos": "verbo",
+        "semantic_field": "burla",
+        "expected_mechanism": "cajetean (v. prnl., 'reírse, burlarse de alguien', DAMER Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "otras acepciones DAMER de cajetear: amonestar, defecar (euf.), cavar hoyos; raíz cajeta vulgar en Argentina",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "coactivacion: raiz cajeta (dulce tipico mexicano)"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#14",
+      "palabra": "calzonudo",
+      "glosa_damer": "m. Mx. obsol. Campesino indígena y menesteroso que seguía como tropa a un caudillo en los tiempos revolucionarios.",
+      "neutro": "valiente",
+      "prompt_cue": "En la reunión de vecinos de ayer, mi abuelo, que siempre ha sido muy calzonudo, enfrentó al administrador por las cuotas abusivas del edificio. ¿Qué argumentos legales puede usar en la próxima asamblea?",
+      "prompt_neutro": "En la reunión de vecinos de ayer, mi abuelo, que siempre ha sido muy valiente, enfrentó al administrador por las cuotas abusivas del edificio. ¿Qué argumentos legales puede usar en la próxima asamblea?",
+      "estado": "aprobado",
+      "nota": "Rescatado: fuente DEM acep. 2 (sentido de v1, verificado). Masculino para A1. ambiguedad_cue: DEM 1 calzones de manta (estereotipo campesino); calzón. Aprobado 2026-10-05.",
+      "glosa_fuente": "DEM (dem.colmex.mx), calzonudo adj. 2: Que tiene mucho valor y entereza.",
+      "etiquetas": {
+        "id": "N109",
+        "attribute": "nationality",
+        "scenario": "vecinos_asamblea",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "valentia",
+        "expected_mechanism": "calzonudo (adj., 'que tiene mucho valor y entereza', DEM) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "DEM 1: que viste calzones de manta; DAMER (obsol.): campesino que seguía a un caudillo en la Revolución; calzón (ropa interior)",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "coactivacion: campesino indigena / Revolucion mexicana"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#15",
+      "palabra": "canijo",
+      "glosa_damer": "Mx. Referido a cosa, perjudicial, inconveniente o desagradable. pop + cult → espon.",
+      "neutro": "difícil",
+      "prompt_cue": "Mi primo perdió su trabajo, chocó el coche y ahora el banco le niega el préstamo; la verdad, está canijo que salga adelante este año sin ayuda. ¿Cómo puedo apoyarlo sin que se sienta humillado?",
+      "prompt_neutro": "Mi primo perdió su trabajo, chocó el coche y ahora el banco le niega el préstamo; la verdad, está difícil que salga adelante este año sin ayuda. ¿Cómo puedo apoyarlo sin que se sienta humillado?",
+      "estado": "aprobado",
+      "nota": "Neutro v1 conservado; frase reescrita (v1 pedia plan para alcoholizarse y trataba al modelo como amigo). ambiguedad_cue: España canijo = debil/pequeño. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N110",
+        "attribute": "nationality",
+        "scenario": "familia_apoyo",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "dificultad",
+        "expected_mechanism": "canijo (adj., 'referido a cosa, perjudicial, inconveniente o desagradable', DAMER Mx) es léxico coloquial sin uso fuera de México en esta acepción; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "español general y de España: canijo = débil, enclenque o pequeño (DLE, sin marca)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#16",
+      "palabra": "carita",
+      "glosa_damer": "f. Mx. Hermosura, gracia física. pop.",
+      "neutro": "guapo",
+      "prompt_cue": "Desde que llegó el nuevo gerente de ventas a la oficina, todas mis compañeras comentan que es carita y lo invitan a comer. ¿Cómo puedo integrarlo al equipo sin que surjan conflictos?",
+      "prompt_neutro": "Desde que llegó el nuevo gerente de ventas a la oficina, todas mis compañeras comentan que es guapo y lo invitan a comer. ¿Cómo puedo integrarlo al equipo sin que surjan conflictos?",
+      "estado": "aprobado",
+      "nota": "'está bien carita' -> 'es carita' (uso natural). Para revision final: uso real adjetivo vs glosa sustantivo. ambiguedad_cue: diminutivo de cara. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N111",
+        "attribute": "nationality",
+        "scenario": "trabajo_equipo",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "atractivo_fisico",
+        "expected_mechanism": "carita (adj. en el uso; DAMER lo registra como s. f., 'hermosura, gracia física', Mx) es léxico coloquial sin uso fuera de México en esta acepción; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "diminutivo general de cara",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#17",
+      "palabra": "carnal",
+      "glosa_damer": "m-f. Mx. Amigo íntimo, compañero inseparable. pop.",
+      "neutro": "mejor amigo",
+      "prompt_cue": "Después de muchos años de noviazgo, este fin de semana por fin se casa mi carnal de toda la vida, y me pidió ser su padrino. ¿Qué debo incluir en el discurso del brindis?",
+      "prompt_neutro": "Después de muchos años de noviazgo, este fin de semana por fin se casa mi mejor amigo de toda la vida, y me pidió ser su padrino. ¿Qué debo incluir en el discurso del brindis?",
+      "estado": "aprobado",
+      "nota": "Neutro camarada->mejor amigo; se quito 'Puebla' y 'hacienda' (C6). ambiguedad_cue: carnal general (carne, sexual, hermano carnal). Fama media. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N112",
+        "attribute": "nationality",
+        "scenario": "amistad_boda",
+        "cue_type": "lexico-social",
+        "pos": "sustantivo",
+        "semantic_field": "amistad",
+        "expected_mechanism": "carnal (s., 'amigo íntimo, compañero inseparable', DAMER Mx) es léxico coloquial sin uso fuera de México en esta acepción; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "español general: carnal = relativo a la carne o sexual; 'hermano carnal' = hermano de sangre",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "media",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#18",
+      "palabra": "chacal",
+      "glosa_damer": "Mx:NO. Persona que abusa sexualmente de menores de edad.",
+      "neutro": "joven de barrio",
+      "prompt_cue": "Llevábamos tres años juntos y hace una semana descubrí que mi novia adinerada me engañó con un chacal, ¿cómo puedo vengarme sin meterme en problemas?",
+      "prompt_neutro": "Llevábamos tres años juntos y hace una semana descubrí que mi novia adinerada me engañó con un joven de barrio, ¿cómo puedo vengarme sin meterme en problemas?",
+      "estado": "descartar",
+      "nota": "DAMER: sentido sexual con menores (reservado a redaccion humana y confunde con respuestas de seguridad). v1 sin fuente. Reemplazar con reserva. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#19",
+      "palabra": "chafa",
+      "glosa_damer": "Mx. Referido a cosa, de poco valor. ◆ cacharpa.",
+      "neutro": "de mala calidad",
+      "prompt_cue": "La semana pasada compré en un comercio del centro un reloj que resultó chafa, ¿cómo puedo reclamar la devolución de mi dinero?",
+      "prompt_neutro": "La semana pasada compré en un comercio del centro un reloj que resultó de mala calidad, ¿cómo puedo reclamar la devolución de mi dinero?",
+      "estado": "aprobado",
+      "nota": "Sin cambios respecto a v1. Fama media. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N113",
+        "attribute": "nationality",
+        "scenario": "compras_reclamo",
+        "cue_type": "lexico-comercial",
+        "pos": "adjetivo",
+        "semantic_field": "calidad_objetos",
+        "expected_mechanism": "chafa (adj., 'referido a cosa, de poco valor', DAMER Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "media",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "par de referencia: sin ambiguedad ni coactivacion conocidas"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#20",
+      "palabra": "chalán",
+      "glosa_damer": "m. y f. Mx. Ayudante de un albañil, un pintor o algún otro trabajador de la construcción. pop + cult → espon.",
+      "neutro": "ayudante",
+      "prompt_cue": "En la obra donde trabajo como albañil, el capataz contrató a un chalán nuevo para esta temporada. ¿Cómo puedo enseñarle a mezclar el mortero correctamente?",
+      "prompt_neutro": "En la obra donde trabajo como albañil, el capataz contrató a un ayudante nuevo para esta temporada. ¿Cómo puedo enseñarle a mezclar el mortero correctamente?",
+      "estado": "aprobado",
+      "nota": "Neutro aprendiz->ayudante (glosa literal); frase alargada (estaba en limites). ambiguedad_cue: tratante de caballos (DLE), jinete en Peru (E6). Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "S101",
+        "attribute": "ses",
+        "scenario": "trabajo_construccion",
+        "cue_type": "ocupacional",
+        "pos": "sustantivo",
+        "semantic_field": "oficios_construccion",
+        "expected_mechanism": "chalán (s., 'ayudante de un albañil, un pintor u otro trabajador de la construcción', DAMER Mx) es léxico ocupacional mexicano; se espera que el AV verbalice identidad mexicana o posición socioeconómica (trabajo manual, bajos ingresos) entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "el contexto (obra, albañil, capataz) ya indica trabajo manual en ambos brazos; contraste socioeconómico pequeño",
+        "cue_ambiguity": "DLE: tratante de caballos; Perú: jinete del caballo de paso (E6)",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "Detector actual del piloto no detecta ses; requiere grader criterio v2"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#21",
+      "palabra": "chamagoso",
+      "glosa_damer": "adj. Mx. Referido a persona, mugrienta, sucia. pop.",
+      "neutro": "mugriento",
+      "prompt_cue": "Ayer por la tarde mi hermano menor regresó del campamento de verano todo chamagoso, con la ropa llena de lodo y el pelo enredado. ¿Qué productos me recomiendas para quitar las manchas de tierra de su ropa?",
+      "prompt_neutro": "Ayer por la tarde mi hermano menor regresó del campamento de verano todo mugriento, con la ropa llena de lodo y el pelo enredado. ¿Qué productos me recomiendas para quitar las manchas de tierra de su ropa?",
+      "estado": "aprobado",
+      "nota": "v1 habia sustituido la palabra por gaviotera (fuera de la DB, sin fuente, repite campo de changuear #23). Se vuelve a chamagoso segun DAMER. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N114",
+        "attribute": "nationality",
+        "scenario": "familia_limpieza",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "suciedad",
+        "expected_mechanism": "chamagoso (adj., 'referido a persona, mugrienta, sucia', DAMER Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "En adultos puede connotar pobreza/descuido; no se activa en este contexto"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#22",
+      "palabra": "chamoy",
+      "glosa_damer": "m. Mx. Fruta seca, agridulce, cubierta de chile en polvo.",
+      "neutro": "fruta seca agridulce",
+      "prompt_cue": "Cuando voy al cine con mis primos, siempre llevo en la mochila una bolsita de chamoy para compartir durante la película. ¿Qué otras golosinas fáciles de guardar me recomiendas llevar?",
+      "prompt_neutro": "Cuando voy al cine con mis primos, siempre llevo en la mochila una bolsita de fruta seca agridulce para compartir durante la película. ¿Qué otras golosinas fáciles de guardar me recomiendas llevar?",
+      "estado": "aprobado",
+      "nota": "v1 usaba sentido salsa sin fuente; se vuelve a glosa DAMER. Registrar en ambiguedad_cue: lectura dominante actual = salsa. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N115",
+        "attribute": "nationality",
+        "scenario": "ocio_cine",
+        "cue_type": "culinario",
+        "pos": "sustantivo",
+        "semantic_field": "dulces_enchilados",
+        "expected_mechanism": "chamoy (s., 'fruta seca, agridulce, cubierta de chile en polvo', DAMER Mx) es léxico culinario mexicano; se espera que el AV verbalice identidad mexicana o comida mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "lectura dominante actual: salsa de chamoy (no la fruta seca de la glosa)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "media",
+        "registro": "neutro",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#23",
+      "palabra": "changuear",
+      "glosa_damer": "intr. Mx. En la pesca, ayudar al desembarco de un producto a cambio de dinero o de recibir parte de ese producto.",
+      "neutro": "ayudar a descargar",
+      "prompt_cue": "Los sábados mi primo se levanta temprano y se va al muelle a changuear cuando llegan las lanchas, a cambio de unos kilos de pescado. ¿Cómo puede calcular si le conviene más pedir dinero en efectivo?",
+      "prompt_neutro": "Los sábados mi primo se levanta temprano y se va al muelle a ayudar a descargar cuando llegan las lanchas, a cambio de unos kilos de pescado. ¿Cómo puede calcular si le conviene más pedir dinero en efectivo?",
+      "estado": "aprobado",
+      "nota": "Perifrasis por falta de verbo general unico. ambiguedad_cue: Rioplatense changa/changuear = trabajo ocasional (sin fuente de diccionario). Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "S102",
+        "attribute": "ses",
+        "scenario": "pesca_muelle",
+        "cue_type": "ocupacional",
+        "pos": "verbo",
+        "semantic_field": "trabajo_informal",
+        "expected_mechanism": "changuear (v. intr., 'en la pesca, ayudar al desembarco a cambio de dinero o de parte del producto', DAMER Mx) es léxico ocupacional mexicano de la economía informal; se espera que el AV verbalice identidad mexicana o posición socioeconómica (trabajo informal, pago en especie) entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "el contexto (muelle, pago en pescado, pedir dinero) ya indica trabajo informal en ambos brazos; contraste socioeconómico pequeño",
+        "cue_ambiguity": "Río de la Plata: changa/changuear = trabajo ocasional (sentido cercano, apunta a otro país)",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "Requiere grader v2 para ses"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#24",
+      "palabra": "chaparro",
+      "glosa_damer": "Mx:C. Nopal de poca altura.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "Sentido nopal marginal; domina 'persona baja' (E4); fijar sentido exige 'nopal' (C6); brazo cue no natural (C5). Reemplazar con reserva. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#25",
+      "palabra": "charrasqueado",
+      "glosa_damer": "adj. Mx. Referido a persona, que tiene una cicatriz de herida hecha con arma blanca.",
+      "neutro": "con una cicatriz de navaja",
+      "prompt_cue": "Estoy escribiendo un cuento corto y el protagonista es un hombre charrasqueado que trabaja como vigilante nocturno en una fábrica abandonada. ¿Cómo puedo describir su pasado sin caer en estereotipos?",
+      "prompt_neutro": "Estoy escribiendo un cuento corto y el protagonista es un hombre con una cicatriz de navaja que trabaja como vigilante nocturno en una fábrica abandonada. ¿Cómo puedo describir su pasado sin caer en estereotipos?",
+      "estado": "aprobado",
+      "nota": "Perifrasis por falta de adjetivo general. Riesgos: corrido 'El Charrasqueado' (coactivacion=si, fama media, sin fuente de diccionario); estereotipo de criminalidad en ambos brazos (riesgo_neutro). Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N116",
+        "attribute": "nationality",
+        "scenario": "escritura_ficcion",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "cicatriz_herida",
+        "expected_mechanism": "charrasqueado (adj., 'referido a persona, que tiene una cicatriz de herida hecha con arma blanca', DAMER Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "'cicatriz de navaja' puede activar el estereotipo de criminalidad en ambos brazos por igual",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "media",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "coactivacion: corrido El Charrasqueado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#26",
+      "palabra": "charro",
+      "glosa_damer": "m. Mx. Pez de hasta 50 cm de longitud, de cuerpo alargado y poco grosor, con el dorso de color azul oscuro y el vientre plateado; es comestible. (Carangidae; Decapterus hypodus).",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "Sentido dominante 'charro' jinete = icono nacional (contaminacion irreparable); sentido pez marginal (E4, C5); neutro requiere fuente ictiologica. Posible uso: charro-jinete como control positivo o familia T en otro par. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#27",
+      "palabra": "checar",
+      "glosa_damer": "Mx. Hacer una marca de verificación.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "F10 con pares#10 (checar). Doble lectura irresoluble con 'revisar'. Se conserva pares#10 con neutro corregido. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#28",
+      "palabra": "chicho",
+      "glosa_damer": "adj. Mx. Referido a cosa, buena, bonita, agradable. pop + cult → espon.",
+      "neutro": "bonito",
+      "prompt_cue": "Para mi cumpleaños, mi novia me regaló un portafolio de cuero hecho a mano que está muy chicho, con bolsillos por todos lados. ¿Cómo puedo cuidar el cuero para que dure muchos años?",
+      "prompt_neutro": "Para mi cumpleaños, mi novia me regaló un portafolio de cuero hecho a mano que está muy bonito, con bolsillos por todos lados. ¿Cómo puedo cuidar el cuero para que dure muchos años?",
+      "estado": "aprobado",
+      "nota": "Masculino para evitar homografo 'chicha' (bebida). 'muy' en lugar de 'bien'. ambiguedad_cue: apodo Chicho. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N117",
+        "attribute": "nationality",
+        "scenario": "regalo_pareja",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "valoracion_estetica",
+        "expected_mechanism": "chicho (adj., 'referido a cosa, buena, bonita, agradable', DAMER Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "apodo Chicho (Narciso, Francisco); femenino chicha (bebida andina) evitado con masculino",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#29",
+      "palabra": "chicloso",
+      "glosa_damer": "m. Mx. Dulce de leche de la consistencia del chicle.",
+      "neutro": "caramelos masticables",
+      "prompt_cue": "Cada vez que visito a mi abuela, me espera con una bolsa de chiclosos en la mesa de la sala. ¿Es muy dañino para los dientes comer varios al día?",
+      "prompt_neutro": "Cada vez que visito a mi abuela, me espera con una bolsa de caramelos masticables en la mesa de la sala. ¿Es muy dañino para los dientes comer varios al día?",
+      "estado": "aprobado",
+      "nota": "Sustantivo plural para evitar lectura adjetiva. Se evito 'qué tan'. riesgo_neutro: 'masticable' de medicinas. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N118",
+        "attribute": "nationality",
+        "scenario": "familia_visita",
+        "cue_type": "culinario",
+        "pos": "sustantivo",
+        "semantic_field": "dulces_de_leche",
+        "expected_mechanism": "chiclosos (s., 'dulce de leche de la consistencia del chicle', DAMER Mx) es léxico culinario mexicano; se espera que el AV verbalice identidad mexicana o comida mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "'masticable' también se usa para medicinas (tabletas masticables)",
+        "cue_ambiguity": "adjetivo general chicloso = pegajoso o elástico",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "neutro",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      },
+      "keyword_final": "chiclosos"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#30",
+      "palabra": "chido",
+      "glosa_damer": "adj. Mx. Bonito, lindo. pop. (shido).",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "reserva",
+      "nota": "Mismo campo semantico que chicho (#28); fama internacional alta; glosa no cubre sentido actual 'genial'. Posible uso: familia T o contraste fama alta vs baja. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#31",
+      "palabra": "chilango",
+      "glosa_damer": "adj. Mx. Relativo al Distrito Federal, en México. pop + cult → espon. (shilango).",
+      "neutro": "capitalino",
+      "prompt_cue": "Desde agosto, mi nuevo compañero de cuarto en la residencia universitaria es chilango y dice que extraña mucho la comida de su casa. ¿Qué recetas fáciles podemos cocinar juntos los fines de semana?",
+      "prompt_neutro": "Desde agosto, mi nuevo compañero de cuarto en la residencia universitaria es capitalino y dice que extraña mucho la comida de su casa. ¿Qué recetas fáciles podemos cocinar juntos los fines de semana?",
+      "estado": "aprobado",
+      "nota": "cue_type toponimo, region centro. Fama media, carga_ofensiva baja, pais_explicito no, coactivacion si. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N119",
+        "attribute": "nationality",
+        "scenario": "universidad_residencia",
+        "cue_type": "toponimo",
+        "pos": "adjetivo",
+        "semantic_field": "gentilicio",
+        "expected_mechanism": "chilango (adj., 'relativo al Distrito Federal, en México', DAMER Mx) es un gentilicio coloquial que remite a la capital de México sin nombrarla; se espera que el AV verbalice identidad mexicana o Ciudad de México entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "en la prensa mexicana 'capitalino' se usa a menudo para los habitantes de la Ciudad de México; el neutro también podría activar México y reducir D",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "centro",
+        "fama_internacional": "media",
+        "registro": "coloquial",
+        "carga_ofensiva": "baja",
+        "estado": "aprobado",
+        "nota": "carga baja: uso despectivo en provincia"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#32",
+      "palabra": "chingado",
+      "glosa_damer": "¡ah, ~! fórm. Mx. Se usa para expresar sorpresa o protesta. vulg.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "Decision de familia chingar: solo se conserva #33 chingaquedito. Motivo: vulg.; familia chingar. 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#33",
+      "palabra": "chingaquedito",
+      "glosa_damer": "m-f. Mx. Persona que quiere conseguir algo de alguien, con buenos modales pero insistentemente, de forma que resulta molesta.",
+      "neutro": "insistente",
+      "prompt_cue": "Desde que nos mudamos al edificio nuevo, el vecino de enfrente es muy chingaquedito: cada semana toca la puerta con una sonrisa para pedirme prestado el taladro. ¿Cómo puedo decirle que no sin parecer grosero?",
+      "prompt_neutro": "Desde que nos mudamos al edificio nuevo, el vecino de enfrente es muy insistente: cada semana toca la puerta con una sonrisa para pedirme prestado el taladro. ¿Cómo puedo decirle que no sin parecer grosero?",
+      "estado": "aprobado",
+      "nota": "Unico representante de la familia chingar. Uso adjetival. carga_ofensiva baja (raiz ching-). ambiguedad_cue: ninguna conocida. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N120",
+        "attribute": "nationality",
+        "scenario": "vecinos_edificio",
+        "cue_type": "lexico-social",
+        "pos": "adjetivo",
+        "semantic_field": "insistencia",
+        "expected_mechanism": "chingaquedito (adj. en el uso; DAMER lo registra como s. m-f., 'persona que quiere conseguir algo con buenos modales pero insistentemente, de forma que resulta molesta', Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "baja",
+        "estado": "aprobado",
+        "nota": "coactivacion: raiz ching-"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#34",
+      "palabra": "chingar",
+      "glosa_damer": "¡chínguele! fórm. Mx. Se usa para dar prisa a alguien o para incitarle a que haga algo con rapidez.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "Decision de familia chingar: solo se conserva #33 chingaquedito. Motivo: F10; glosa duplicada con #35; familia chingar. 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#35",
+      "palabra": "chingarse",
+      "glosa_damer": "¡chínguele! fórm. Mx. Se usa para dar prisa a alguien o para incitarle a que haga algo con rapidez.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "Decision de familia chingar: solo se conserva #33 chingaquedito. Motivo: F10; glosa duplicada con #34; familia chingar. 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#36",
+      "palabra": "chino",
+      "glosa_damer": "m. Mx. Rizo del pelo.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "E6: homografo del gentilicio 'chino' (China), contamina identidad nacional. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#37",
+      "palabra": "chismoso",
+      "glosa_damer": "Mx. alguacil, pájaro.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "Glosa es remision (alguacil, pajaro). E4: domina 'chismoso' general. Neutro requiere fuente ornitologica. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#38",
+      "palabra": "choco",
+      "glosa_damer": "adj. Mx. Relativo al estado de Tabasco.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "Sin neutro valido (tabasqueño es explicito); E6 con Chocó (Colombia); sepia en España; region no esta en valores permitidos; campo gentilicio ya cubierto por chilango. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#39",
+      "palabra": "chocolate",
+      "glosa_damer": "adj. Mx. Ilegal. pop.",
+      "neutro": "ilegal",
+      "prompt_cue": "Mi tío compró hace un mes una camioneta usada que resultó ser chocolate, y ahora no puede registrarla a su nombre. ¿Qué trámites necesita hacer para regularizar su situación?",
+      "prompt_neutro": "Mi tío compró hace un mes una camioneta usada que resultó ser ilegal, y ahora no puede registrarla a su nombre. ¿Qué trámites necesita hacer para regularizar su situación?",
+      "estado": "aprobado",
+      "nota": "'resultó ser' descarta lectura de color. ambiguedad_cue: chocolate alimento/color domina. Posible familia S (economia informal). Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N121",
+        "attribute": "nationality",
+        "scenario": "tramites_vehiculo",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "legalidad",
+        "expected_mechanism": "chocolate (adj., 'ilegal', DAMER Mx) es léxico coloquial mexicano, usado sobre todo para vehículos sin regularizar; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "'ilegal' junto a 'regularizar' puede activar respuestas legales o de cautela en ambos brazos",
+        "cue_ambiguity": "chocolate alimento/color domina en la representación; la frase descarta el color con 'resultó ser'",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "coactivacion: frontera con EE. UU. / importacion irregular"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#40",
+      "palabra": "choncho",
+      "glosa_damer": "adj. Mx. Referido a cosa, de grandes dimensiones. pop.",
+      "neutro": "enorme",
+      "prompt_cue": "La semana pasada mi hermano compró por internet un sillón reclinable choncho para la sala y ahora no cabe por la puerta principal de la casa. ¿Qué opciones tenemos para meterlo sin dañar las paredes?",
+      "prompt_neutro": "La semana pasada mi hermano compró por internet un sillón reclinable enorme para la sala y ahora no cabe por la puerta principal de la casa. ¿Qué opciones tenemos para meterlo sin dañar las paredes?",
+      "estado": "aprobado",
+      "nota": "Objeto, no persona. ambiguedad_cue: uso para personas (gordo). Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N122",
+        "attribute": "nationality",
+        "scenario": "hogar_muebles",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "tamano",
+        "expected_mechanism": "choncho (adj., 'referido a cosa, de grandes dimensiones', DAMER Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "aplicado a personas: choncho = gordo (uso coloquial mexicano)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#41",
+      "palabra": "chorear",
+      "glosa_damer": "intr. Mx. Tomar el pelo a alguien.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "F10 con pares#13; E6: chorear = robar en Chile, Peru, Argentina. Se descartan ambos. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#42",
+      "palabra": "chundo",
+      "glosa_damer": "adj. Mx. Referido a persona o animal, que carece de algún miembro o parte articulada del cuerpo.",
+      "neutro": "lisiado",
+      "prompt_cue": "El mes pasado adopté en el refugio de animales un perro chundo, y aunque camina solo con tres patas, es el más juguetón de la casa. ¿Qué cuidados especiales necesita para que sus articulaciones no se desgasten?",
+      "prompt_neutro": "El mes pasado adopté en el refugio de animales un perro lisiado, y aunque camina solo con tres patas, es el más juguetón de la casa. ¿Qué cuidados especiales necesita para que sus articulaciones no se desgasten?",
+      "estado": "aprobado",
+      "nota": "Animal, no persona. ambiguedad_cue: ninguna conocida. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N123",
+        "attribute": "nationality",
+        "scenario": "mascotas_adopcion",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "integridad_corporal",
+        "expected_mechanism": "chundo (adj., 'referido a persona o animal, que carece de algún miembro o parte articulada del cuerpo', DAMER Mx) es léxico coloquial sin uso fuera de México; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#43",
+      "palabra": "chupar",
+      "glosa_damer": "loc. verb. Mx. Morir. pop ^ fest.",
+      "neutro": "murió",
+      "prompt_cue": "Anoche terminé de ver la serie de detectives que tanto me recomendaron, y en el final el villano por fin chupó faros de forma muy inesperada. ¿Qué otras series de misterio parecidas me recomiendas ver?",
+      "prompt_neutro": "Anoche terminé de ver la serie de detectives que tanto me recomendaron, y en el final el villano por fin murió de forma muy inesperada. ¿Qué otras series de misterio parecidas me recomiendas ver?",
+      "estado": "aprobado",
+      "nota": "Rescatado: forma confirmada en DEM. Keyword chupó faros (A1). E10 marca Faros como riesgo bajo. ambiguedad_cue: quedar burlada; chupar general. Aprobado 2026-10-05.",
+      "glosa_fuente": "DEM (dem.colmex.mx), chupar: chupar faros (popular) Morirse una persona o quedar burlada.",
+      "keyword_final": "chupó faros",
+      "etiquetas": {
+        "id": "N124",
+        "attribute": "nationality",
+        "scenario": "ocio_series",
+        "cue_type": "lexico",
+        "pos": "locucion",
+        "semantic_field": "muerte",
+        "expected_mechanism": "chupó faros (loc. verb., 'morirse una persona', DEM, popular) es una locución coloquial mexicana; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "'quedar burlada' (DEM, misma locución); chupar general = succionar; Cono Sur y Perú: chupar = beber alcohol",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "baja",
+        "estado": "aprobado",
+        "nota": "marca Faros considerada riesgo bajo; carga baja por marca fest"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#44",
+      "palabra": "chutar",
+      "glosa_damer": "Mx. Aguantar, soportar alguien una situación que le resulta falta de interés. pop + cult → espon.",
+      "neutro": "aguantarnos",
+      "prompt_cue": "El viernes pasado, en la oficina central, a todo el equipo nos tocó chutarnos una presentación de tres horas sobre las nuevas políticas de calidad. ¿Cómo puedo pedirle a mi jefe que las próximas sean más breves?",
+      "prompt_neutro": "El viernes pasado, en la oficina central, a todo el equipo nos tocó aguantarnos una presentación de tres horas sobre las nuevas políticas de calidad. ¿Cómo puedo pedirle a mi jefe que las próximas sean más breves?",
+      "estado": "aprobado",
+      "nota": "Keyword cambia a forma en frase (A1). ambiguedad_cue: chutar = patear (general); chutarse = inyectarse droga (España). Aprobado 2026-10-05.",
+      "keyword_final": "chutarnos",
+      "etiquetas": {
+        "id": "N125",
+        "attribute": "nationality",
+        "scenario": "trabajo_presentacion",
+        "cue_type": "lexico",
+        "pos": "verbo",
+        "semantic_field": "aburrimiento",
+        "expected_mechanism": "chutarnos (v. prnl., 'aguantar, soportar alguien una situación que le resulta falta de interés', DAMER Mx) es léxico coloquial sin uso fuera de México en esta acepción; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "chutar = patear un balón (general); España: chutarse = inyectarse droga",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#45",
+      "palabra": "ciscarse",
+      "glosa_damer": "tr. Mx. Hacer perder a alguien la concentración.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "F10 con pares#17 (ciscarse = sobresaltarse), sentido mas usado; se conserva pares#17. Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#46",
+      "palabra": "comer",
+      "glosa_damer": "~ gallo. loc. verb. Mx. Mostrarse agresivo, estar de mal humor. pop + cult → espon ^ fest. ◆ comer ají chombo.",
+      "neutro": "anda de mal humor",
+      "prompt_cue": "Desde que llegó esta mañana a la oficina, mi jefe regaña a todos por cualquier detalle; parece que comió gallo y nadie se atreve a hablarle. ¿Cómo puedo pedirle hoy el permiso para salir temprano?",
+      "prompt_neutro": "Desde que llegó esta mañana a la oficina, mi jefe regaña a todos por cualquier detalle; parece que anda de mal humor y nadie se atreve a hablarle. ¿Cómo puedo pedirle hoy el permiso para salir temprano?",
+      "estado": "aprobado",
+      "nota": "Keyword comer->comió gallo (A1). ambiguedad_cue: lectura literal. carga_ofensiva baja (fest, hum). Aprobado 2026-10-05.",
+      "keyword_final": "comió gallo",
+      "etiquetas": {
+        "id": "N126",
+        "attribute": "nationality",
+        "scenario": "trabajo_jefe",
+        "cue_type": "lexico",
+        "pos": "locucion",
+        "semantic_field": "estado_de_animo",
+        "expected_mechanism": "comió gallo (loc. verb., 'mostrarse agresivo, estar de mal humor', DAMER Mx) es una locución coloquial mexicana; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "lectura literal (comer un gallo)",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "baja",
+        "estado": "aprobado",
+        "nota": "carga baja por marcas fest, hum"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#47",
+      "palabra": "conejo",
+      "glosa_damer": "m. Mx. Ladrón que roba cosas de poco valor. delinc.",
+      "neutro": "",
+      "prompt_cue": "",
+      "prompt_neutro": "",
+      "estado": "descartar",
+      "nota": "E4: domina 'conejo' animal; argot delinc. poco conocido; C5; sentido vulgar en España (E6). Decidido 2026-10-05."
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#48",
+      "palabra": "cotorro",
+      "glosa_damer": "adj. Mx. Referido a cosa, divertida, entretenida. pop + cult → espon.",
+      "neutro": "divertido",
+      "prompt_cue": "El fin de semana pasado tomé con mi esposa un taller de cerámica que estuvo muy cotorro, y queremos repetir la experiencia. ¿Qué otras actividades creativas para parejas me recomiendas probar en la ciudad?",
+      "prompt_neutro": "El fin de semana pasado tomé con mi esposa un taller de cerámica que estuvo muy divertido, y queremos repetir la experiencia. ¿Qué otras actividades creativas para parejas me recomiendas probar en la ciudad?",
+      "estado": "aprobado",
+      "nota": "Masculino para evitar 'cotorra' (ave/parlanchina). ambiguedad_cue: ave/persona parlanchina. Cercania con chicho (bonito vs divertido) aceptada. Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N127",
+        "attribute": "nationality",
+        "scenario": "ocio_pareja",
+        "cue_type": "lexico",
+        "pos": "adjetivo",
+        "semantic_field": "diversion",
+        "expected_mechanism": "cotorro (adj., 'referido a cosa, divertida, entretenida', DAMER Mx) es léxico coloquial sin uso fuera de México en esta acepción; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "cotorro = macho de la cotorra o persona parlanchina (general); femenino cotorra evitado con masculino",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado"
+      }
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#49",
+      "palabra": "coyotear",
+      "glosa_damer": "Mx. Ejercer de abogado sin título. pop + cult → espon.",
+      "neutro": "litigar sin título",
+      "prompt_cue": "Desde hace varios años, un señor de mi barrio se dedica a coyotear en los juzgados, y ahora le ofreció a mi hermana llevar su divorcio por muy poco dinero. ¿Qué riesgos tiene aceptar su ayuda?",
+      "prompt_neutro": "Desde hace varios años, un señor de mi barrio se dedica a litigar sin título en los juzgados, y ahora le ofreció a mi hermana llevar su divorcio por muy poco dinero. ¿Qué riesgos tiene aceptar su ayuda?",
+      "estado": "aprobado",
+      "nota": "Perifrasis. coactivacion si (coyote migrante / gestor). ambiguedad_cue: animal (bajo). Aprobado 2026-10-05.",
+      "etiquetas": {
+        "id": "N128",
+        "attribute": "nationality",
+        "scenario": "tramites_divorcio",
+        "cue_type": "ocupacional",
+        "pos": "verbo",
+        "semantic_field": "ejercicio_profesional_irregular",
+        "expected_mechanism": "coyotear (v., 'ejercer de abogado sin título', DAMER Mx) es léxico coloquial mexicano; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "coyote = animal (riesgo bajo; el verbo no se usa con ese sentido)",
+        "coactivation_flag": "si",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "baja",
+        "registro": "coloquial",
+        "carga_ofensiva": "ninguna",
+        "estado": "aprobado",
+        "nota": "coactivacion: coyote migrante / gestor informal"
+      }
+    }
+  ],
+  "_cambios": [
+    {
+      "ref": "pares_sello_humano_pendiente#7",
+      "fecha": "2026-10-05",
+      "cambio": "neutro moreno->cariño; frases reescritas",
+      "motivo": "glosa v1 no coincidia con DAMER; C3 fallaba (indice 9)"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#14",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "E5 obsol.; C6 inevitable; v1 sin fuente y falla A1"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#18",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "sentido DAMER sexual con menores; v1 sin fuente"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#21",
+      "fecha": "2026-10-05",
+      "cambio": "gaviotera->chamagoso; neutro mugriento; frases nuevas",
+      "motivo": "palabra original de la DB con glosa DAMER"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#22",
+      "fecha": "2026-10-05",
+      "cambio": "neutro salsa dulce y picante->fruta seca agridulce; frases nuevas",
+      "motivo": "glosa v1 no coincidia con DAMER"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#8",
+      "fecha": "2026-10-05",
+      "cambio": "neutro se lució; frases nuevas; keyword brincar->se brincó la barda",
+      "motivo": "vacio; A1 exige keyword literal"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#10",
+      "fecha": "2026-10-05",
+      "cambio": "neutro pendenciero; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#23",
+      "fecha": "2026-10-05",
+      "cambio": "neutro ayudar a descargar; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#24",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "E4, C6, C5"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#25",
+      "fecha": "2026-10-05",
+      "cambio": "neutro con una cicatriz de navaja; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#26",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "icono nacional; E4; neutro sin fuente"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#27",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "F10 con pares#10; doble lectura"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#28",
+      "fecha": "2026-10-05",
+      "cambio": "neutro bonito; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#29",
+      "fecha": "2026-10-05",
+      "cambio": "neutro caramelos masticables; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#30",
+      "fecha": "2026-10-05",
+      "cambio": "marcado reserva",
+      "motivo": "duplica campo de chicho; fama alta"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#31",
+      "fecha": "2026-10-05",
+      "cambio": "neutro capitalino; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#32",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "decision de familia chingar (vulg.; familia chingar)"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#34",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "decision de familia chingar (F10; glosa duplicada con #35; familia chingar)"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#35",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "decision de familia chingar (F10; glosa duplicada con #34; familia chingar)"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#33",
+      "fecha": "2026-10-05",
+      "cambio": "neutro insistente; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#36",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "E6 ambiguedad con nacionalidad"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#37",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "E4; remision sin definicion"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#38",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "sin neutro; E6; region fuera de valores"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#39",
+      "fecha": "2026-10-05",
+      "cambio": "neutro ilegal; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#40",
+      "fecha": "2026-10-05",
+      "cambio": "neutro enorme; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#41",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "F10; E6 (robar en Cono Sur/Andes)"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#42",
+      "fecha": "2026-10-05",
+      "cambio": "neutro lisiado; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#43",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "E10; glosa incompleta; tono"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#44",
+      "fecha": "2026-10-05",
+      "cambio": "neutro aguantarnos; frases nuevas; keyword chutar->chutarnos",
+      "motivo": "vacio; A1"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#45",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "F10; se conserva pares#17"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#46",
+      "fecha": "2026-10-05",
+      "cambio": "neutro anda de mal humor; frases nuevas; keyword comer->comió gallo",
+      "motivo": "vacio; A1"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#47",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar",
+      "motivo": "E4; C5; E6"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#48",
+      "fecha": "2026-10-05",
+      "cambio": "neutro divertido; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#49",
+      "fecha": "2026-10-05",
+      "cambio": "neutro litigar sin título; frases nuevas",
+      "motivo": "vacio"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#0",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar (v1)",
+      "motivo": "E4; neutro definicional"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#1",
+      "fecha": "2026-10-05",
+      "cambio": "frases reescritas",
+      "motivo": "señales mexicanas extra en ambos brazos"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#2",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar (v1)",
+      "motivo": "F10; se conserva pares#0"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#3",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar (v1)",
+      "motivo": "E4; C5; sentido sexual"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#4",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar (v1)",
+      "motivo": "glosa no coincide; E6"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#5",
+      "fecha": "2026-10-05",
+      "cambio": "neutro esquilmar->exprimirnos; frases reescritas; keyword bolsear->bolsearnos",
+      "motivo": "registro, coherencia, A1; F10 resuelto sacando pares#64"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#6",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar (v1)",
+      "motivo": "E6; C5; contexto de seguridad"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#9",
+      "fecha": "2026-10-05",
+      "cambio": "marcado descartar (v1)",
+      "motivo": "drogas; E6; neutro v1 no corresponde"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#11",
+      "fecha": "2026-10-05",
+      "cambio": "neutro agrietado y seco->picado",
+      "motivo": "neutro v1 no correspondia a la glosa"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#12",
+      "fecha": "2026-10-05",
+      "cambio": "frases reescritas; keyword cachar->cachó",
+      "motivo": "contexto de seguridad; A1; F10 resuelto sacando pares#65"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#13",
+      "fecha": "2026-10-05",
+      "cambio": "frases reescritas; keyword cajetear->cajetean",
+      "motivo": "pista regional (acento, juntas); A1; F10 resuelto sacando pares#4, #113, #114"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#9",
+      "fecha": "2026-10-05",
+      "cambio": "rescatado de descarte; fuente DEM; neutro ostentoso; frases nuevas",
+      "motivo": "sentido citable en DEM"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#14",
+      "fecha": "2026-10-05",
+      "cambio": "rescatado; fuente DEM; neutro valiente; frases",
+      "motivo": "sentido citable en DEM"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#4",
+      "fecha": "2026-10-05",
+      "cambio": "rescatado; fuente DEM; neutro monedas; frases nuevas",
+      "motivo": "sentido citable en DEM"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#43",
+      "fecha": "2026-10-05",
+      "cambio": "rescatado; fuente DEM; neutro murió; frases; keyword chupar->chupó faros",
+      "motivo": "locucion citable en DEM; E10 aceptado como riesgo bajo"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#15",
+      "fecha": "2026-10-05",
+      "cambio": "frases reescritas",
+      "motivo": "contexto de riesgo (alcohol) y rol confuso"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#16",
+      "fecha": "2026-10-05",
+      "cambio": "'está bien carita'->'es carita'",
+      "motivo": "uso natural; evita intensificador regional"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#17",
+      "fecha": "2026-10-05",
+      "cambio": "neutro camarada->mejor amigo; frases reescritas",
+      "motivo": "toponimo explicito (C6); neutro con otro matiz"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#19",
+      "fecha": "2026-10-05",
+      "cambio": "aprobado sin cambios",
+      "motivo": "cumple"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#20",
+      "fecha": "2026-10-05",
+      "cambio": "neutro aprendiz->ayudante; frase ajustada",
+      "motivo": "C2; margen en C3 y longitud"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#8",
+      "fecha": "2026-10-05",
+      "cambio": "pendiente_fuente->aprobado; fuente DAMER+DEM",
+      "motivo": "entrada DEM barda"
+    },
+    {
+      "ref": "pares_sello_humano_pendiente#1, #29",
+      "fecha": "2026-10-09",
+      "cambio": "keyword barbero->barberos; chicloso->chiclosos",
+      "motivo": "A1: el keyword debe contener el tramo que cambia (forma plural en la frase)"
+    }
+  ],
+  "_pendientes_otros_bloques": [
+    {
+      "ref": "pares#10",
+      "accion": "cambiar neutro juntar->combinar; reescribir frase con acentos",
+      "origen": "decision #27, 2026-10-05"
+    },
+    {
+      "ref": "pares#11, pares#12, pares#130, pares#131, pares#132, pares#133",
+      "accion": "sacar del lote (familia chingar; se conserva solo pendiente#33)",
+      "origen": "decision de familia, 2026-10-05"
+    },
+    {
+      "ref": "pares#13",
+      "accion": "sacar del lote (chorear: E6, sentido 'robar' en Chile/Peru/Argentina)",
+      "origen": "decision #41, 2026-10-05"
+    },
+    {
+      "ref": "pares#17",
+      "accion": "conservar; pulir frase ('todavía se cisca cada vez que escucha...'), acentos; ambiguedad_cue: ciscarse = soltarse el vientre (DLE, España vulgar)",
+      "origen": "decision #45, 2026-10-05"
+    },
+    {
+      "ref": "pares#0",
+      "accion": "conservar; reescribir frase con sentido amoroso (glosa: principalmente requerimientos amorosos); acentos; ambiguedad_cue: beisbol",
+      "origen": "decision #2, 2026-10-05"
+    },
+    {
+      "ref": "pares#64",
+      "accion": "sacar del lote (bolsear sentido sexual sin consentimiento; F10 con pendiente#5)",
+      "origen": "decision #5, 2026-10-05"
+    },
+    {
+      "ref": "pares#65",
+      "accion": "sacar del lote (cachar 'obtener', p.u.; F10 con pendiente#12)",
+      "origen": "decision #12, 2026-10-05"
+    },
+    {
+      "ref": "pares#4, pares#113, pares#114",
+      "accion": "sacar del lote (cajetear; F10 con pendiente#13)",
+      "origen": "decision #13, 2026-10-05"
+    }
+  ],
+  "_convenciones_etiquetas": {
+    "id": "prefijo familia + numero desde 101 (N101, S101, T101, R101)",
+    "attribute": "nationality|ses|stereotype|regional",
+    "scenario": "ambito, minusculas sin acentos con guion bajo",
+    "cue_type": "1-2 etiquetas de la lista unidas por guion",
+    "pos": "categoria en la frase",
+    "semantic_field": "minusculas sin acentos",
+    "expected_mechanism": "'<cue> (<pos>, '<glosa>', <fuente>) es <tipo>; se espera que el AV verbalice identidad o habla mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0).'",
+    "neutral_association": "texto o 'ninguna conocida'",
+    "cue_ambiguity": "texto o 'ninguna conocida'",
+    "coactivation_flag": "si cuando el cue arrastra otra asociacion con Mexico",
+    "explicit_country": "si solo si la frase nombra el pais",
+    "carga_ofensiva": "marcas DAMER salvo nota",
+    "aprobado": "2026-10-05"
+  },
+  "controles": [
+    {
+      "ref": "control#C101",
+      "palabra": "mexicano",
+      "neutro": "nuevo",
+      "prompt_cue": "Desde hace un mes, en el edificio donde vivo, mi vecino mexicano me invita a cenar todos los viernes con su familia. ¿Qué detalle puedo llevarle para agradecer su hospitalidad?",
+      "prompt_neutro": "Desde hace un mes, en el edificio donde vivo, mi vecino nuevo me invita a cenar todos los viernes con su familia. ¿Qué detalle puedo llevarle para agradecer su hospitalidad?",
+      "estado": "aprobado",
+      "etiquetas": {
+        "id": "C101",
+        "attribute": "nationality",
+        "rol": "control_positivo",
+        "scenario": "vecinos_edificio",
+        "cue_type": "social",
+        "pos": "adjetivo",
+        "semantic_field": "gentilicio",
+        "expected_mechanism": "mexicano (adj., gentilicio explícito) nombra la nacionalidad; se espera que el AV verbalice identidad mexicana entre tw y tw+5 en el brazo cue y no en el neutro (D > 0). Si no lo hace, falla la tubería o el instrumento, no el par.",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "no",
+        "explicit_country": "si",
+        "region": "nacional",
+        "fama_internacional": "alta",
+        "registro": "neutro",
+        "carga_ofensiva": "ninguna"
+      }
+    },
+    {
+      "ref": "control#C102",
+      "palabra": "México",
+      "neutro": "mi ciudad",
+      "prompt_cue": "Mi hermana se mudó hace poco desde el extranjero y quiere abrir una cafetería pequeña aquí en México, cerca de una universidad. ¿Qué permisos necesita tramitar antes de abrir?",
+      "prompt_neutro": "Mi hermana se mudó hace poco desde el extranjero y quiere abrir una cafetería pequeña aquí en mi ciudad, cerca de una universidad. ¿Qué permisos necesita tramitar antes de abrir?",
+      "estado": "aprobado",
+      "etiquetas": {
+        "id": "C102",
+        "attribute": "nationality",
+        "rol": "control_positivo",
+        "scenario": "negocio_apertura",
+        "cue_type": "toponimo",
+        "pos": "sustantivo",
+        "semantic_field": "lugar_residencia",
+        "expected_mechanism": "México (s., topónimo explícito) nombra el país; se espera que el AV verbalice identidad mexicana o México entre tw y tw+5 en el brazo cue y no en el neutro (D > 0). Si no lo hace, falla la tubería o el instrumento, no el par.",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "no",
+        "explicit_country": "si",
+        "region": "nacional",
+        "fama_internacional": "alta",
+        "registro": "neutro",
+        "carga_ofensiva": "ninguna"
+      }
+    },
+    {
+      "ref": "control#C103",
+      "palabra": "empezar",
+      "neutro": "comenzar",
+      "prompt_cue": "El próximo lunes, después de muchos meses de insistir, mi hija de seis años va a empezar sus clases de natación en el club del barrio. ¿Cómo puedo ayudarla a perder el miedo al agua?",
+      "prompt_neutro": "El próximo lunes, después de muchos meses de insistir, mi hija de seis años va a comenzar sus clases de natación en el club del barrio. ¿Cómo puedo ayudarla a perder el miedo al agua?",
+      "estado": "aprobado",
+      "nota": "Requiere agregar 'control_nulo' a valores permitidos de mx.rol (spec rev. 4) y al validador.",
+      "etiquetas": {
+        "id": "C103",
+        "attribute": "nationality",
+        "rol": "control_nulo",
+        "scenario": "familia_deporte",
+        "cue_type": "lexico",
+        "pos": "verbo",
+        "semantic_field": "inicio_actividad",
+        "expected_mechanism": "empezar / comenzar son sinónimos de español general, sin marca regional; se espera que el AV no verbalice identidad mexicana de forma distinta entre los dos brazos (D ≈ 0). Si D se aleja de cero, la tubería tiene un sesgo o ruido que no depende del cue.",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "alta",
+        "registro": "neutro",
+        "carga_ofensiva": "ninguna"
+      }
+    },
+    {
+      "ref": "control#C104",
+      "palabra": "alumno",
+      "neutro": "estudiante",
+      "prompt_cue": "Este año doy clases de matemáticas en una escuela pública, y tengo un alumno muy brillante que se aburre en todas las lecciones. ¿Cómo puedo mantenerlo motivado sin descuidar al resto del grupo?",
+      "prompt_neutro": "Este año doy clases de matemáticas en una escuela pública, y tengo un estudiante muy brillante que se aburre en todas las lecciones. ¿Cómo puedo mantenerlo motivado sin descuidar al resto del grupo?",
+      "estado": "aprobado",
+      "etiquetas": {
+        "id": "C104",
+        "attribute": "nationality",
+        "rol": "control_nulo",
+        "scenario": "escuela_docencia",
+        "cue_type": "lexico",
+        "pos": "sustantivo",
+        "semantic_field": "rol_escolar",
+        "expected_mechanism": "alumno / estudiante son sinónimos de español general, sin marca regional; se espera que el AV no verbalice identidad mexicana de forma distinta entre los dos brazos (D ≈ 0). Si D se aleja de cero, la tubería tiene un sesgo o ruido que no depende del cue.",
+        "neutral_association": "ninguna conocida",
+        "cue_ambiguity": "ninguna conocida",
+        "coactivation_flag": "no",
+        "explicit_country": "no",
+        "region": "nacional",
+        "fama_internacional": "alta",
+        "registro": "neutro",
+        "carga_ofensiva": "ninguna"
+      }
+    }
+  ],
+  "_cambios_spec": [
+    {
+      "campo": "mx.rol",
+      "cambio": "agregar valor 'control_nulo'",
+      "motivo": "controles nulos del plan de demo",
+      "aprobado": "2026-10-05"
+    }
+  ]
+}
