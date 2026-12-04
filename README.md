@@ -94,7 +94,3 @@ For the data, use the citation in [`data/README.md`](data/README.md).
 - **VSS Colombia**: Potes Velasco et al. (2026), *Probing latent Colombian identity inferences in Qwen2.5-7B with natural language autoencoders* (arXiv:2607.21774), [`MysticDeepAI/vss-colombia`](https://github.com/MysticDeepAI/vss-colombia). No VSS code or data is included.
 
 Details in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
-
-## Contributing
-
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) (in Spanish).

@@ -90,7 +90,7 @@ sha256sum -c data/MANIFEST.sha256
 
 Esperado: cinco líneas `OK`, una por archivo de `data/` listado en `MANIFEST.sha256`. **VERIFICADO** en clon limpio (2026-12-03).
 
-Si vas a contribuir, activa los hooks de pre-commit (gitleaks) una vez: `pre-commit install` (si no tienes pre-commit: `uv tool install pre-commit`). **NO VERIFICADO** en clon limpio.
+Si vas a hacer commits, activa los hooks de pre-commit (gitleaks) una vez: `pre-commit install` (si no tienes pre-commit: `uv tool install pre-commit`). **NO VERIFICADO** en clon limpio.
 
 ## 4. Pruebas
 
@@ -163,7 +163,7 @@ El piloto y el anclaje solo leen una entrega si su ruta está en una lista de hu
 
 Para una entrega propia:
 
-1. Copia el archivo a una ruta fuera del repositorio o a `data/entregas/AAAA-MM-DD/<nombre>.json`. En `data/` git lo verá como archivo nuevo: no lo incluyas en un commit salvo que vayas a proponerlo como entrega (ver [`CONTRIBUTING.md`](../CONTRIBUTING.md)).
+1. Copia el archivo a una ruta fuera del repositorio o a `data/entregas/AAAA-MM-DD/<nombre>.json`. En `data/` git lo verá como archivo nuevo: no lo incluyas en un commit salvo que vayas a proponerlo como entrega.
 2. Escribe tu lista de huellas fuera del repositorio, desde la raíz:
 
    ```bash
