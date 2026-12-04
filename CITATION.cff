@@ -8,7 +8,7 @@ license: Apache-2.0
 version: "1.0.0"
 date-released: "2026-12-03"
 repository-code: "https://github.com/Desiler1fro/nla-mx"
-abstract: "Inferencias latentes de identidad mexicana en Qwen2.5-7B con autoencoders de lenguaje natural (NLA): réplica y extensión del método VSS con mexicanismos, tubería de medición reproducible y visor de resultados."
+abstract: "Inferencias latentes de identidad mexicana en Qwen2.5-7B mediante autoencoders de lenguaje natural (NLA): réplica y extensión del método VSS con mexicanismos"
 keywords:
   - interpretability
   - natural-language-autoencoders
