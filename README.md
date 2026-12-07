@@ -74,6 +74,8 @@ The last command prints only a checksum, counts and ids, among them `pares=54 ap
 
 `apps/webapp` is a read-only Next.js viewer of local pilot runs. It reads the runs in `experimentos/m1/v3` or in the folder given by `NLA_MX_EXPERIMENTOS_DIR`, and never writes there. See [`docs/replicacion.md`](docs/replicacion.md), section 15. Verified in a clean clone.
 
+The 7,072 descriptions from `exp-c1` can be browsed online at [nla-mx-visor](https://desiler1fro.github.io/nla-mx-visor/), a static, exploratory page that does not replace the reading fixed in advance.
+
 ## Data and licenses
 
 - Code and documentation: Apache-2.0 ([`LICENSE`](LICENSE), [`NOTICE`](NOTICE)).

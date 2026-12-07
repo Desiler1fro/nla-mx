@@ -16,6 +16,17 @@ Para leerlos sin la jerga interna, empieza por [`../metodo.md`](../metodo.md).
 
 Los resultados de esas lecturas están en [`../../results/`](../../results/README.md).
 
+## Nota: `scripts/piloto_m1_v3.py` después de la lectura fijada
+
+La lectura fijada de exp-c1 (sección 14) registra `scripts/piloto_m1_v3.py` con la huella `96f5c08c186dcf915d17c6d03318b16de316b524ebd48f11c5ca9a456ae525a2`. La versión publicada tiene `c8d70a454e7463100c2e0caac53571202ab9a0f875a9b2d715f808ce321eb6e6`. Entre las dos hubo dos cambios, los dos del 3 dic 2026, al preparar la publicación:
+
+| Cambio | Qué cambió | ¿Afecta la medición? |
+|---|---|---|
+| F3: scripts, CUDA y portabilidad (24 líneas añadidas, 7 quitadas) | Añade `cuda` a `--dispositivo`, marcado como no verificado: imprime un aviso y exige en `/health` que cinco campos de cuantización valgan None o False. Actualiza el texto de `--huellas`: la lista por omisión pasa a `data/MANIFEST.sha256` (la ruta cambia en `scripts/huellas.py`) | No. Con `--dispositivo cpu` o `mps` el código es el mismo, y la lista de huellas solo decide qué entrega se acepta, no cómo se mide |
+| F4: documentación (1 línea) | Un comentario cita el criterio por su ruta nueva | No: es un comentario |
+
+Todas las corridas publicadas (los controles del 9 y el 12 nov y las tandas de exp-c1, del 24 al 27 nov 2026) corrieron con la versión `96f5c08c…`, la única que hubo entre el 5 nov y el 3 dic 2026. Los commits intermedios están en el historial de desarrollo, que no se publica.
+
 ## Cómo comprobar las huellas
 
 Desde la raíz del repositorio:
