@@ -1,6 +1,6 @@
 # results/
 
-Resultados de las corridas del estudio en Qwen2.5-7B-Instruct (capa 20), con el criterio de lectura `v3-2026-10-30` ([`docs/preregistro/criterio-lectura-v3.md`](../docs/preregistro/criterio-lectura-v3.md)). Los crudos de cada corrida (`progreso.jsonl`) no se incluyen por su tamaño.
+Resultados de las corridas del estudio en Qwen2.5-7B-Instruct (capa 20), con el criterio de lectura `v3-2026-10-30` ([`docs/preregistro/criterio-lectura-v3.md`](../docs/preregistro/criterio-lectura-v3.md)). Los crudos de cada corrida (`progreso.jsonl`) no se incluyen por su tamaño. Las 7 072 descripciones del verbalizador en `exp-c1` se pueden explorar en el visor [nla-mx-visor](https://desiler1fro.github.io/nla-mx-visor/), una herramienta exploratoria que no sustituye la lectura fijada.
 
 ## exp-c1: experimentales del conjunto 1
 
@@ -33,6 +33,16 @@ En cada carpeta, `c1/` y `c2/` son las dos tandas, con la salida completa del pi
 | `controles/ctrl-v7-7b/c1/resultados.json` | C107 a C110 | `805c8ac784d0ad066c469388d6758a2c7e44dab28cc3f716898ec09e17d03e78` |
 | `controles/ctrl-v7-7b/c2/resultados.json` | C196, C198, C111 y C112 | `8f7c302f6b7908d397291670c14a2ef2eb0890ede6d1df580b3a84b13e26e710` |
 | `controles/ctrl-v7-7b/tabla-q1-q16.md` | los ocho | `daf5424fd862c33edfedbd490676af52ee0bec0964969f1e95afe018060b306c` |
+
+## Campos de `resultados.json`
+
+Los `resultados.json` de los controles son la salida completa de `scripts/piloto_m1_v3.py` con `--criterio v3-2026-10-30`. Tres campos se prestan a confusión:
+
+| Campo | Qué es |
+|---|---|
+| `pares[].resumen.D_estricto` y `pares[].resumen.D_amplio` | Métrica del criterio v2: D = Δ_cue − Δ_neutro, donde Δ es el máximo de la ventana menos la línea base (s = detecciones / K), con el detector estricto o el amplio. Se conservan por compatibilidad; no son la medida del criterio v3 |
+| `pares[].resumen.v3` | Medida del criterio v3, en cuentas enteras, por detector (`estricto` y `amplio`). La principal está en `tw`: `c_cue`, `c_neutro`, su diferencia y `supera_umbral`. También trae la ventana (`D_ventana`), las posiciones nulas y el fondo |
+| `criterio.umbral.calculado_4_2` = "sin implementar en este paso" | Se refiere a cada corrida, que usa el umbral de respaldo (`criterio.umbral.tipo` = `respaldo`, regla 4.4, c = 3). El umbral calculado de la regla 4.2 se obtiene con las nulas de todas las tandas juntas en `scripts/analisis_conjunto_v3.py` (lectura fijada de exp-c1, regla 5.1); en exp-c1 dio c = 3 (`exp-c1/lectura-exp-c1.json`, `f3`) |
 
 ## Saneado
 

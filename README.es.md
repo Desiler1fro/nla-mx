@@ -74,6 +74,8 @@ El último comando imprime solo una huella, conteos e ids, entre ellos `pares=54
 
 `apps/webapp` es un visor de solo lectura, en Next.js, de las corridas locales del piloto. Lee las corridas de `experimentos/m1/v3` o de la carpeta que indique `NLA_MX_EXPERIMENTOS_DIR`, y nunca escribe en ella. Ver [`docs/replicacion.md`](docs/replicacion.md), sección 15. Verificado en un clon limpio.
 
+Las 7 072 descripciones de `exp-c1` se pueden explorar en línea en [nla-mx-visor](https://desiler1fro.github.io/nla-mx-visor/), una página estática y exploratoria que no sustituye la lectura fijada.
+
 ## Datos y licencias
 
 - Código y documentación: Apache-2.0 ([`LICENSE`](LICENSE), [`NOTICE`](NOTICE)).
