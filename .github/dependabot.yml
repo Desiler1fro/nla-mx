@@ -1,7 +1,10 @@
+# Actualizaciones de versión en pausa (open-pull-requests-limit: 0) desde
+# el 2026-12-07. Para reactivarlas, quitar esa línea en cada entrada.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /apps/webapp
+    open-pull-requests-limit: 0
     schedule:
       interval: monthly
     groups:
@@ -20,6 +23,7 @@ updates:
         update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
+    open-pull-requests-limit: 0
     schedule:
       interval: monthly
 # uv (services/nla) queda fuera a propósito: services/nla es la copia verificada del
